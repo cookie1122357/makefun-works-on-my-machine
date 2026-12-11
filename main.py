@@ -5,7 +5,7 @@ Writes one excuse for "it works on my machine" to /output/entry.txt.
 
 import os
 
-ENTRY = "It works on my machine \u2014 which is the only machine that has the undocumented env var, the magic cache, and the demo gods on its side."
+ENTRY = "It works on my machine. Production disagrees, but production never met the one undocumented env var, the warm cache, and my laptop\u2019s good mood."
 
 LIMIT = 200
 
